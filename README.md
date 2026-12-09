@@ -1,40 +1,65 @@
-# Hi, I'm Ali Irfan 👋
+# Ali Irfan 👋
 
 ### Software Engineer | AI & SaaS Developer
 
-I build software products focused on AI, intelligent applications, and scalable SaaS solutions.
+I build software products focused on AI, intelligent applications, scalable SaaS platforms, and cross-platform mobile experiences.
 
-I'm currently focused on developing AI-powered platforms, Retrieval-Augmented Generation (RAG) systems, and reliable multi-tenant software architectures.
+My work focuses on practical engineering, maintainable architecture, reliable backend systems, and useful user experiences.
 
-### What I'm Working On
+### Tech Stack
 
-- Building AI-powered SaaS applications.
-- Exploring RAG systems and intelligent AI agents.
-- Designing multi-tenant application architectures.
-- Improving backend engineering and software reliability.
+**Languages**
+- TypeScript
+- JavaScript
+
+**Frontend & Mobile**
+- React
+- Next.js
+- React Native
+- Expo
+
+**Backend & Data**
+- Node.js
+- Express
+- PostgreSQL
+- Firebase
+- Redis
+- Drizzle ORM
+
+**AI & Infrastructure**
+- Retrieval-Augmented Generation (RAG)
+- AI Agents and LLM Applications
+- AWS S3
+- Docker
+- BullMQ
+
+**Tools & Quality**
+- Zod
+- Vitest
+- pnpm
+- Google APIs
+
+### Areas of Focus
+
+- AI-powered applications and intelligent agents.
+- Retrieval-Augmented Generation (RAG) systems.
+- Multi-tenant SaaS architecture.
+- Full-stack web and mobile development.
+- Backend engineering and API design.
+- Cloud storage, background processing, and testing.
 
 ### Featured Project
 
-**RAG Business Platform**
+**[RAG Business Platform](https://github.com/aliirfan-dev/reg-saas-software)**
 
-A multi-tenant RAG chatbot SaaS platform designed to support AI-powered business assistants.
-
-[Explore the repository](https://github.com/aliirfan-dev/reg-saas-software)
-
-### Technical Focus
-
-- TypeScript
-- AI & Large Language Model Applications
-- Retrieval-Augmented Generation (RAG)
-- SaaS Architecture
-- API Design
+A multi-tenant RAG chatbot SaaS platform focused on AI-powered business assistants and knowledge workflows.
 
 ### Engineering Principles
 
-- Clean and maintainable code
-- Secure application architecture
-- Reliable software systems
-- Continuous learning and improvement
+- Clean and maintainable code.
+- Reliable and secure architecture.
+- Practical problem-solving.
+- Continuous testing and improvement.
 
 ---
 
